@@ -1,0 +1,9 @@
+# Packet captures and sensitive material
+*.pcap
+*.pcapng
+*.cap
+*.key
+*.pem
+*.log
+.DS_Store
+Thumbs.db
